@@ -19,22 +19,16 @@ hls4mlprj_*
 outputs/
 .python-version
 
-
-sat_6_*/dataset/
-sat_6_*/models*/
-sat_6_*/*prj_*/
-sat_6_*/*prjs_*/
-sat_6_*/projects*/
-sat_6_*/relatorios*/
-
-tensorflow/sat_6/t1*/dataset/
-tensorflow/sat_6/t1*/models/
-tensorflow/sat_6/t1/*t1_projects/
-tensorflow/sat_6/t1/apresentacao
-tensorflow/sat_6/t1/da_*/
-tensorflow/sat_6/t1/comparacao_finn
-
-
-tensorflow/sat_6/t1_int/project*/
-
+# --- experimentos sat_6 (tensorflow/ e pytorch/) ---
 *logs/
+*/sat_6/t1*/dataset/
+*/sat_6/t1*/models/
+*/sat_6/t1*/apresentacao/
+*/sat_6/t1*/docs/
+*/sat_6/t1*/proje*/
+*/sat_6/t1*/*_projects/
+*/sat_6/t1*/*finn*/
+*/sat_6/t1*/relatorios*/
+*/sat_6/t1*/tcc*/
+tensorflow/sat_6/t1/dados*
+tensorflow/sat_6/t1/comparacao_finn/
